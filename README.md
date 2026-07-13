@@ -1,43 +1,73 @@
-# UpTask_MERN_TypeScript - React_Query - Frontend
+# UpTask Client
 
-Esta aplicacion nos permite y nos da una solucion a crear y administrar cada proyecto que vayamos creando, permite crear proyectos dandoles el nombre del cliente, nombre del proyecto y una breve descripcion de este. Permite agregar tareas a cada proyecto, que se separan depende a su estado en el que se modifique (pendiente, en espera, en progreso, en revision, completado) podemos arrastrar cada tarea y soltarla en el estado que deseemos o desde la misma edicion con el (select) le podremos cambiar el estado.
-Permite agregar colaboradores a cada proyecto, los cuales pueden agregar notas a las tareas o cambiarlas de estado depende en lo que esten trabajando.
-Este proyecto usa una Rest API como backend creada en NodeJs con Express, el enlace a este repositorio del backend estara al final del readme. Para este proyecto se usaron las siguientes tecnologias: 
+Frontend de **UpTask**, una aplicación de gestión de proyectos y tareas estilo Kanban. Permite crear proyectos, asignar colaboradores y administrar tareas mediante estados personalizables con soporte de drag & drop.
 
-  ## Frontend
-  - React
-  - Javascript
-  - TypeScript
-  - React-Query
-  - React-Router-Dom 
-  - Zod
-  - TailwindCss
-  - CSS
-  - Html
-  - Hecho con Vite,
-  - Axios
-  - ChakraUi
-  - dnd-kit/core
-  - HeadlessUi
-  - React-Toastify
-  - Mejora en performance renderizando componentes especificos
-  ## Backend
-  - Node
-  - Express
-  - MongoDB
-  - Mongoose
-  - Bcrypt
-  - JsonWebToken
-  - Cors
-  - dotenv
-  - TypeScript
-  - NodeMailer
-  - Morgan
+🔗 **Repositorio Backend:** [UpTask Server](https://github.com/CamiloVelasquezBotero/UpTask-Server)
+🌐 **Demo:** [Ver aplicación en vivo](https://up-task-mern-type-script-react-quer.vercel.app)
 
-### Ir a Repositorio Backend: https://github.com/CamiloVelasquezBotero/Backend_UpTask-MERN-TypeScript_ReactQuery
+> **Cuenta de prueba**
+> Usuario: `correo@correo.com`
+> Contraseña: `password`
 
-#### PREVIEW: https://up-task-mern-type-script-react-quer.vercel.app
-#### Cuenta de Prueba: User: correo@correo.com | Password: password
+> ⚠️ El backend está desplegado en un hosting gratuito, por lo que la primera petición puede tardar ~50 segundos en responder mientras el servidor se activa.
 
-### Nota del Preview: 
-La API esta  en un host de hobbie, por lo cual la primera peticion, puede durar alrededor de 50 seg mientras se habilita
+---
+
+## Funcionalidades
+
+- **Gestión de proyectos**: creación de proyectos con nombre de cliente, nombre del proyecto y descripción.
+- **Gestión de tareas**: cada tarea pertenece a un estado (`pendiente`, `en espera`, `en progreso`, `en revisión`, `completado`).
+- **Drag & Drop**: cambio de estado de tareas arrastrándolas entre columnas, o mediante selección manual.
+- **Colaboradores**: los proyectos permiten agregar colaboradores, quienes pueden añadir notas y actualizar el estado de las tareas en las que trabajan.
+- **Autenticación**: registro, login y confirmación de cuenta vía correo electrónico con JWT.
+- **Rendimiento**: renderizado optimizado mediante componentes específicos para evitar renders innecesarios.
+
+---
+
+## Tecnologías
+
+### Frontend (este repositorio)
+
+| Tecnología | Uso |
+|---|---|
+| React + TypeScript | UI |
+| Vite | Bundler |
+| TanStack Query (React Query) | Manejo de estado del servidor |
+| React Router DOM | Enrutamiento |
+| Zod | Validación de esquemas |
+| Tailwind CSS + Chakra UI | Estilos |
+| HeadlessUI | Componentes accesibles |
+| dnd-kit/core | Drag and drop |
+| Axios | Cliente HTTP |
+| React Toastify | Notificaciones |
+
+### Backend
+
+| Tecnología | Uso |
+|---|---|
+| Node.js + Express | Servidor y enrutamiento |
+| TypeScript | Tipado estático |
+| MongoDB + Mongoose | Base de datos y modelado |
+| JSON Web Token | Autenticación |
+| Bcrypt | Hashing de contraseñas |
+| Nodemailer | Envío de correos de confirmación |
+| Cors / dotenv / Morgan | Configuración y logging |
+
+---
+
+## Arquitectura
+
+Este repositorio ([UpTask Client](https://github.com/CamiloVelasquezBotero/UpTask-Client)) consume la API REST expuesta por el [servidor](https://github.com/CamiloVelasquezBotero/UpTask-Server). Ambos proyectos forman parte del sistema **UpTask**.
+
+---
+
+## Repositorios relacionados
+
+- 🔗 Backend: [UpTask Server](https://github.com/CamiloVelasquezBotero/UpTask-Server)
+
+---
+
+## Autor
+
+**Camilo Velasquez Botero**
+[GitHub](https://github.com/CamiloVelasquezBotero)
